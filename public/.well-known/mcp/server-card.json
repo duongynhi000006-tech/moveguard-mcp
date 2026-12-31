@@ -1,0 +1,23 @@
+{
+  "schema": "https://modelcontextprotocol.io/schemas/server-card/2025-11-25",
+  "name": "moveguard-mcp",
+  "title": "MoveGuard-MCP — Aptos Move 2.x Static Security Analyzer",
+  "version": "1.0.0",
+  "license": "MIT",
+  "ecosystem": "aptos",
+  "endpoint": "https://moveguard-mcp.pages.dev/mcp",
+  "healthEndpoint": "https://moveguard-mcp.pages.dev/health",
+  "repository": "https://github.com/duongynhi000006-tech/moveguard-mcp",
+  "protocolVersion": "2025-03-26",
+  "rulesCount": 16,
+  "tools": [
+    "audit_move_module",
+    "generate_move_sarif",
+    "list_moveguard_rules"
+  ],
+  "privacy": {
+    "outboundNetworkCalls": 0,
+    "codeRetention": "none",
+    "zeroSecrets": true
+  }
+}

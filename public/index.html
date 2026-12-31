@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoveGuard-MCP — Aptos Move 2.x Static Security Analyzer</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <h1>MoveGuard-MCP v1.0.0</h1>
+  <p class="lead">Zero-dependency MIT static security analyzer, OASIS SARIF 2.1.0 CI linter, and Streamable-HTTP MCP server for Aptos Move 2.x smart contracts.</p>
+  <section class="card">
+    <h2>Live Aptos-Only Endpoints</h2>
+    <ul>
+      <li><strong>Health:</strong> <code>GET https://moveguard-mcp.pages.dev/health</code></li>
+      <li><strong>Server Card:</strong> <code>GET https://moveguard-mcp.pages.dev/.well-known/mcp/server-card.json</code></li>
+      <li><strong>MCP JSON-RPC 2.0:</strong> <code>POST https://moveguard-mcp.pages.dev/mcp</code> (<code>audit_move_module</code>, <code>generate_move_sarif</code>, <code>list_moveguard_rules</code>)</li>
+      <li><strong>Public MIT Repository:</strong> <code>https://github.com/duongynhi000006-tech/moveguard-mcp</code></li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>16 Aptos Move 2.x Detectors (MG-01..MG-16)</h2>
+    <p>Covers privileged <code>entry</code> functions missing <code>&amp;signer</code> authorization, unprotected <code>code::publish_package_txn</code> upgrades, exposed <code>SignerCapability</code> / <code>ExtendRef</code> / <code>MintRef</code> / <code>TransferRef</code>, unsafe randomness test-and-abort patterns, <code>timestamp::now_seconds()</code> entropy, unchecked withdrawal amounts, unallowlisted generic <code>Coin&lt;T&gt;</code> entrypoints, and unbounded vector loops. Zero external npm dependencies, zero outbound network calls, zero code retention.</p>
+  </section>
+</main>
+</body>
+</html>
